@@ -1217,6 +1217,11 @@ FACEBOOK ▪ \40 elisamaria.cabral \A INSTRAGRAM ▪ \40 elisamcabral";}
 #volia .bio:before {content: "Vólia L. do Amaral";}
 #volia .bio:after {content: "Engenheira / poeta";}
 
+/* WAGNO LIRA */
+#wagno .fotobio {content: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWHVnR_XWYKpwh0XjdLicQSqmUZFa8vnclwx-6-LebJyeeOZbWVLtaw_HCBfa9RurDZwCS-0w20jafO_O8b2kzetWkpgZwBk5zCkZWTTsg-NH6UK4OAH2EJibWlqWnHemJ5Yk0IBaoc7ecahyphenhyphenBTSJbQdUbgIXCiZdRd1VzFYHqCMrwsUojJB8tLRKcO_0/s1600/Wagno-Lira.webp);}
+#wagno .bio:before {content: "Wagno Lira";}
+#wagno .bio:after {content: "Advogado, ator, cantor e escritor, com atuação profissional e cultural na Paraíba. Graduado em Direito e pós-graduado em Ciência Política. Paralelamente à carreira jurídica, dedica-se à música, ao teatro e à literatura. Participou dos corais do Ministério Público da Paraíba, do Unipê e da OAB. Publica contos e ensaios que exploram questões filosóficas, existenciais e culturais, incluindo o imaginário nordestino. \A \2E3B \A INSTAGRAM ▪ @vwagnolira";}
+
 /* WJ SOLHA */
 #solha .fotobio {content: url(https://1.bp.blogspot.com/-aMNyrvzibng/X85zi0_JCbI/AAAAAAACj5o/SfXe5UJn4cEll89QaFOd-d_8s7pl1ziagCLcBGAsYHQ/s0/Waldemar%2BSolha%2B2.jpg);}
 #solha .bio:before {content: "W.J. SOLHA";}
